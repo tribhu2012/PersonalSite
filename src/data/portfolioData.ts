@@ -385,6 +385,36 @@ export const lab: {
     repo: 'https://github.com/tribhu2012/PowerBI_Projects/blob/main/Ecommerce%20Analytics/EcommerceAnalytics.pbix',
     repoLabel: 'View the Power BI file',
   },
+  {
+    title: '30-Day Hospital Readmission Prediction',
+    tagline: 'Predictive modeling for diabetic patient follow-up prioritisation',
+    status: 'complete',
+    year: '2026',
+    description:
+      'A final project for OPIM 5604 – Predictive Modeling at the University of Connecticut. The team cleaned 101,766 hospital stays from 130 U.S. hospitals down to 69,987 unique patients, compared classification models with cross-validation and evaluated the final models on a held-out test set.',
+    points: [
+      'Identified whether prior visits, length of stay, medications or discharge destination most strongly predict 30-day readmission',
+      'Measured how many readmissions a model can catch before discharge and the resulting false-alarm cost',
+    ],
+    technologies: ['Python', 'Jupyter Notebook', 'scikit-learn', 'pandas'],
+    images: [{ src: '/read.png', label: 'Readmission prediction' }],
+    repo: 'https://github.com/tddd0702/diabetes-readmission-prediction',
+  },
+  {
+    title: 'BlueShell Quote Conversion',
+    tagline: 'Predicting which auto-insurance quotes become bound policies',
+    status: 'complete',
+    year: '2026',
+    description:
+      'A UConn Travelers University Modeling Competition 2026 project for BlueShell Insurance. The team predicted CONVERT_IND across 7,375 holdout quotes using related policy, driver and vehicle tables, with an 11.2% base conversion rate.',
+    points: [
+      'Addressed the central research question: who is most likely to bind an auto-insurance policy?',
+      'Built a Python and Jupyter Notebook workflow to model and prioritise quote conversion outcomes',
+    ],
+    technologies: ['Python', 'Jupyter Notebook', 'scikit-learn', 'pandas'],
+    images: [{ src: '/blueshell.png', label: 'BlueShell conversion model' }],
+    repo: 'https://github.com/tddd0702/blueshell-quote-conversion',
+  },
   /* Upcoming projects go here, e.g.
   {
     title: 'Next project',
@@ -417,6 +447,14 @@ export const events: {
   description?: string
   photos: string[]
 }[] = [
+  {
+    title: 'RIMS ERM 2026',
+    date: 'Oct 2026',
+    location: 'Columbus, OH',
+    role: 'Attendee',
+    description: 'Attended RIMS ERM 2026 in Columbus, Ohio on 19–20 October, connecting with risk and insurance professionals.',
+    photos: ['/events/rims1.jpeg', '/events/rims2.jpeg'],
+  },
   {
     title: 'Visit to the NYSE',
     date: 'Oct 2026',
