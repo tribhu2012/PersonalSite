@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /Tribhuwan-Bhatta-CV.pdf
+Disallow: /TribhuwanCV.pdf

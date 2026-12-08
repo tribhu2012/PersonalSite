@@ -208,7 +208,7 @@ function App() {
       >
         <div
           className={`mx-auto flex items-center justify-between gap-4 rounded-full bg-white shadow-[0_10px_30px_rgba(15,23,42,0.12)] transition-all duration-300 ${
-            compact ? 'max-w-3xl px-4 py-2 sm:px-5' : 'max-w-5xl px-5 py-3 sm:px-7'
+            compact ? 'max-w-4xl px-4 py-2 sm:px-5' : 'max-w-7xl px-5 py-3 sm:px-7'
           }`}
         >
           <nav className="hidden flex-1 items-center gap-5 text-[15px] font-semibold text-slate-800 lg:flex" aria-label="Primary navigation">

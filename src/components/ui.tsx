@@ -107,7 +107,7 @@ export function Card({
 }
 
 export function Container({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return <div className={`mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 ${className}`}>{children}</div>
+  return <div className={`mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-10 2xl:px-12 ${className}`}>{children}</div>
 }
 
 export function Button({ children, variant = 'primary', className = '', href, ...props }: ButtonProps) {

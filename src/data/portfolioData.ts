@@ -18,7 +18,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/tribbhatt/',
   github: 'https://github.com/tribhu2012',
   medium: 'https://medium.com/@tribhuwanbhatt7',
-  resumeUrl: '/Tribhuwan-Bhatta-CV.pdf',
+  resumeUrl: '',
 }
 
 /**
